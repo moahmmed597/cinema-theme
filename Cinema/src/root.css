@@ -1,0 +1,17 @@
+:root {
+    --cn-bg: 7, 8, 10;
+    --cn-panel: 16, 17, 21;
+    --cn-card: 24, 26, 31;
+    --cn-line: 255, 255, 255;
+    --cn-accent: 102, 108, 255;
+    /* names the Game Ratings plugin uses (its colour presets / OLED override these) */
+    --st-accent-1: 102, 108, 255;
+    --st-accent-2: 135, 140, 255;
+    --st-background: 7, 8, 10;
+    --st-color-1: 12, 13, 16;
+    --st-color-2: 24, 26, 31;
+    --st-color-3: 14, 15, 18;
+    --st-color-4: 18, 19, 23;
+    --st-color-5: 34, 36, 42;
+    --st-color-6: 30, 32, 38;
+}

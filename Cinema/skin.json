@@ -1,0 +1,41 @@
+{
+    "name": "Cinema",
+    "description": "A dark, cinematic Steam: a big moving hero on Home, rows of studios, franchises, genres and platforms, and a cleaner, darker Store and Community. Made to go with the Game Ratings plugin.",
+    "author": "7m",
+    "version": "1.0.0",
+    "tags": [
+        "Dark",
+        "Cinematic",
+        "OLED",
+        "Store"
+    ],
+    "RootColors": "./src/root.css",
+    "Patches": [
+        {
+            "MatchRegexString": "^Steam$",
+            "TargetCss": "src/library.css"
+        },
+        {
+            "MatchRegexString": ".ModalDialogPopup",
+            "TargetCss": "src/library.css"
+        },
+        {
+            "MatchRegexString": "Supernav$",
+            "TargetCss": "src/menu.css"
+        },
+        {
+            "MatchRegexString": "Menu$",
+            "TargetCss": "src/menu.css"
+        },
+        {
+            "MatchRegexString": "https://store\\.steampowered\\.com(/.*)?",
+            "TargetCss": "src/store.css",
+            "TargetJs": "src/store.js"
+        },
+        {
+            "MatchRegexString": "https://steamcommunity\\.com(/.*)?",
+            "TargetCss": "src/store.css",
+            "TargetJs": "src/store.js"
+        }
+    ]
+}

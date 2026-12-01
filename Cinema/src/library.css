@@ -1,0 +1,79 @@
+/* Cinema — library window: near-black, soft corners, smooth hovers */
+@import url("./root.css");
+
+/* marker the Game Ratings plugin reads to know Cinema is the active theme (no waiting) */
+:root { --cinema-theme: 1; }
+/* the bottom dock replaces these, hidden from the very first frame */
+[class*="SuperNavBar"], [class*="BottomBarContainer"] { display: none !important; }
+/* Steam's own Home (the view that holds "What's New") never shows: the Cinema home replaces it */
+[class~="AppDetailsMain"]:has([class~="UpdatesContainer"]), [class~="Collection"]:has([class~="UpdatesContainer"]) { visibility: hidden !important; }
+
+body, #root, .SteamUIPopupHTML { background-color: rgb(var(--st-background)) !important; }
+
+/* top bar */
+[class*="TopBar"], [class*="TitleBar"] { background: rgb(var(--st-background)) !important; }
+
+/* left game list */
+[class*="LeftListSizableContainer"], [class*="GameListHomeAndSearch"], [class*="ReactVirtualized__Grid"] { background: rgb(var(--st-color-1)) !important; }
+[class*="LeftListSizableContainer"] { border-radius: 0 14px 14px 0; }
+[class*="LibraryWindowDivider"] { opacity: 0; }
+
+/* main area */
+[class*="LibraryDisplay"], [class*="MainPanel"], [class*="ContentFrame"] { background: rgb(var(--st-background)) !important; }
+
+/* game page: rounder blocks, darker panels */
+[class*="AppDetailsOverviewPanel"] [class*="Panel"][class*="AppDetailsSection"],
+[class*="PlayBar"] { border-radius: 14px !important; }
+[class*="PlayBar"] { background: rgba(var(--st-color-2), .92) !important; backdrop-filter: blur(10px); }
+
+/* buttons */
+[class*="DialogButton"], [class*="appactionbutton"] { border-radius: 999px !important; transition: transform .15s ease, filter .15s ease !important; }
+[class*="DialogButton"]:hover, [class*="appactionbutton"]:hover { transform: translateY(-1px); filter: brightness(1.12); }
+
+/* library covers lift on hover */
+[class*="LibraryItemBox"] { border-radius: 10px !important; transition: transform .2s ease, box-shadow .2s ease !important; }
+[class*="LibraryItemBox"]:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 28px rgba(0, 0, 0, .55); }
+
+/* thin scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(var(--cn-line), .14); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* dialogs / settings */
+[class*="ModalPosition"] [class*="DialogContent"], [class*="PagedSettingsDialog"] { background: rgb(var(--st-color-1)) !important; }
+
+/* ---------- game list: tucked at the left edge on every page, slides out on hover ---------- */
+._3xRRJfD2xy95i9NhJxLTp0 > ._9sPoVBFyE_vE87mnZJ5aB {
+    width: 14px !important; min-width: 14px !important; max-width: 14px !important; flex: 0 0 14px !important;
+    overflow: hidden !important; position: relative; border-radius: 0 12px 12px 0;
+    background: rgb(var(--st-color-1)) !important;
+    transition: all .35s cubic-bezier(.2, .8, .2, 1);
+    box-shadow: inset -2px 0 0 rgba(var(--st-accent-1), .55);
+}
+._3xRRJfD2xy95i9NhJxLTp0 > ._9sPoVBFyE_vE87mnZJ5aB:hover {
+    width: 290px !important; min-width: 290px !important; max-width: 290px !important; flex-basis: 290px !important;
+    box-shadow: 12px 0 40px rgba(0, 0, 0, .6);
+}
+._3xRRJfD2xy95i9NhJxLTp0 > ._9sPoVBFyE_vE87mnZJ5aB:not(:hover) * { visibility: hidden !important; }
+._3xRRJfD2xy95i9NhJxLTp0 > ._9sPoVBFyE_vE87mnZJ5aB:not(:hover)::after {
+    content: "›"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 800; color: rgba(var(--st-accent-1), .9); pointer-events: none;
+}
+._3xRRJfD2xy95i9NhJxLTp0 > ._276E6ijBpjMA2_iTxNhhjc { display: none !important; }
+._3xRRJfD2xy95i9NhJxLTp0 > ._3BFcmjAaMyP6GTPwc0VyWi { min-width: 0 !important; flex: 1 1 auto !important; }
+/* the list's own colours follow the theme */
+._9sPoVBFyE_vE87mnZJ5aB, ._9sPoVBFyE_vE87mnZJ5aB [class*="GameListHomeAndSearch"], ._9sPoVBFyE_vE87mnZJ5aB [class*="ReactVirtualized"],
+._9sPoVBFyE_vE87mnZJ5aB [class*="Container"] { background-color: rgb(var(--st-color-1)) !important; }
+._9sPoVBFyE_vE87mnZJ5aB [class*="HomeBox"], ._9sPoVBFyE_vE87mnZJ5aB input { background: rgb(var(--st-color-2)) !important; border-radius: 10px !important; }
+._9sPoVBFyE_vE87mnZJ5aB [class*="gamelistentry"][class*="Selected"], ._9sPoVBFyE_vE87mnZJ5aB [class*="Selected"] { background: rgba(var(--st-accent-1), .28) !important; }
+/* account / bell / gear panel at the bottom-left: only with the list open */
+[class*="TitleBarControls"] { transition: opacity .25s ease; }
+body:not(:has(._9sPoVBFyE_vE87mnZJ5aB:hover)) [class*="TitleBarControls"]:not(:hover) { opacity: 0 !important; visibility: hidden !important; }
+
+/* ---------- downloads page ---------- */
+[class*="DownloadsPage"], [class*="downloads_"] { background: rgb(var(--st-background)) !important; }
+[class*="DownloadItem"], [class*="DownloadQueue"] [class*="Item"] { border-radius: 14px !important; background: rgb(var(--st-color-2)) !important; margin-bottom: 8px; transition: transform .25s ease; }
+[class*="DownloadItem"]:hover { transform: translateX(4px); }
+
+/* ---------- smoother everything ---------- */
+[class*="LibraryItemBox"], [class*="DialogButton"], [class*="Panel"] a { transition-timing-function: cubic-bezier(.2, .8, .2, 1) !important; }

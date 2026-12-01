@@ -1,0 +1,6 @@
+/* Cinema — menus and supernav: dark glass */
+@import url("./root.css");
+body, .contextMenuContents, [class*="contextMenuContents"] { background: rgba(14, 15, 18, .97) !important; }
+.contextMenuContents, [class*="contextMenuContents"] { border-radius: 12px !important; border: 1px solid rgba(255, 255, 255, .08) !important; overflow: hidden; }
+[class*="contextMenuItem"] { border-radius: 8px !important; margin: 2px 4px !important; transition: background .12s ease; }
+[class*="contextMenuItem"]:hover { background: rgba(var(--st-accent-1), .22) !important; }

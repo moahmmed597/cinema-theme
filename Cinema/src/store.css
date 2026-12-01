@@ -1,0 +1,140 @@
+/* Cinema — Store & Community */
+:root {
+    --cn-bg: #07080a;
+    --cn-panel: #111216;
+    --cn-card: #181a1f;
+    --cn-line: rgba(255, 255, 255, .08);
+    --cn-text: #e8eaed;
+    --cn-dim: #9aa0a6;
+    --cn-accent: #666cff;
+}
+
+/* ---------- background: no blue gradients, deep black ---------- */
+html, body, body.v6, body.v7, .responsive_page_frame, .responsive_page_content, .page_content_ctn, .home_page_body_ctn,
+.home_page_content, #store_header, .store_header_ctn, .page_background_holder, .game_page_background, .game_page_background.game,
+#responsive_page_template_content, .apphub_background, .profile_page, .profile_content, .pagecontent {
+    background-color: var(--cn-bg) !important;
+    background-image: none !important;
+}
+.page_background_holder, .home_page_gutter, .home_page_gutter_block { opacity: .35; }
+body { color: var(--cn-text) !important; }
+
+/* ---------- store navigation bar: floating dark glass ---------- */
+#store_nav_area .store_nav_bg, .store_nav, ._1sOaXrj0g1MbM5I2kh0ubw {
+    background: rgba(24, 26, 31, .82) !important;
+    backdrop-filter: blur(12px);
+    border-radius: 14px !important;
+    border: 1px solid var(--cn-line) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .45) !important;
+}
+#store_nav_area .tab, .store_nav .tab { border-radius: 10px; transition: background .15s ease; }
+#store_nav_area .tab:hover { background: rgba(255, 255, 255, .08) !important; }
+#store_nav_search_term, .searchbox { border-radius: 999px !important; background: rgba(0, 0, 0, .45) !important; border: 1px solid var(--cn-line) !important; }
+
+/* ---------- section titles ---------- */
+.home_page_content h2, .home_section_title, .home_ctn h2, .page_content h2, ._3vMIpMwHu3SHJwm9iq4UIn, .title_left_desc, .home_title {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    letter-spacing: .2px !important;
+    text-transform: none !important;
+    color: #fff !important;
+}
+
+/* ---------- big featured carousel ---------- */
+#home_maincap_v7, .home_cluster_ctn, .carousel_container.maincap, .store_main_capsule, .main_cluster_content {
+    border-radius: 18px !important;
+    overflow: hidden;
+}
+.store_main_capsule, #home_maincap_v7 .store_main_capsule {
+    background: var(--cn-card) !important;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .6) !important;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.store_main_capsule:hover { transform: translateY(-2px); box-shadow: 0 24px 60px rgba(0, 0, 0, .7) !important; }
+.store_main_capsule .info, .store_main_capsule .info_bg { background: linear-gradient(180deg, rgba(24, 26, 31, .5), rgba(14, 15, 18, .95)) !important; }
+
+/* ---------- every game card: rounded, lifts on hover ---------- */
+.store_capsule, .tab_item, .home_area_spotlight, .special_tiles_ctn a, .carousel_items > a, .search_result_row,
+.recommendation_carousel_item, .dailydeal_ctn, .home_marketing_message, .store_capsule_frame, .salepreviewwidgets_StoreSaleWidgetContainer_UlvA2,
+.ImpressionTrackedElement > a, .gamehover_Tooltip, .wishlist_row, .Panel.Focusable[class*="CapsuleContainer"] {
+    border-radius: 12px !important;
+    overflow: hidden;
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease !important;
+}
+.store_capsule:hover, .tab_item:hover, .home_area_spotlight:hover, .carousel_items > a:hover, .special_tiles_ctn a:hover,
+.recommendation_carousel_item:hover, .ImpressionTrackedElement > a:hover {
+    transform: translateY(-4px) scale(1.015);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, .65), 0 0 0 2px var(--cn-accent) !important;
+    z-index: 2;
+}
+.tab_item, .search_result_row, .wishlist_row { background: var(--cn-card) !important; margin-bottom: 6px !important; border: none !important; }
+.tab_item:hover, .search_result_row:hover { background: #20232a !important; }
+.tab_content_ctn, .home_tabs_content, #tab_content_ctn { background: transparent !important; }
+.home_tabs_row .home_tab, .home_tab .tab_content { border-radius: 10px 10px 0 0 !important; background: var(--cn-panel) !important; }
+.home_tab.active .tab_content { background: var(--cn-card) !important; color: #fff !important; }
+
+/* ---------- prices ---------- */
+.discount_block, .discount_final_price, .discount_original_price, .discount_prices { border-radius: 8px !important; }
+.discount_pct, .bundle_base_discount { background: #3d8b2f !important; color: #d4ff9e !important; border-radius: 6px !important; font-weight: 800 !important; }
+.discount_block { background: rgba(0, 0, 0, .55) !important; }
+
+/* ---------- carousel arrows & dots ---------- */
+.arrow.left, .arrow.right, .carousel_container .arrow { background: rgba(0, 0, 0, .55) !important; border-radius: 999px !important; backdrop-filter: blur(6px); }
+.carousel_thumbs > div, .carousel_thumbs .focus { border-radius: 999px !important; }
+
+/* ---------- game page ---------- */
+.game_page_background .page_content, .game_background_glow { background: transparent !important; }
+.game_area_purchase_game, .game_area_purchase_game_wrapper .game_area_purchase_game, .block.responsive_apppage_details_right, .glance_ctn,
+.game_meta_data .block, #game_area_description, .game_page_autocollapse, .rightcol .block, .user_reviews_summary_bar, .review_box {
+    background: var(--cn-panel) !important;
+    border-radius: 14px !important;
+    border: 1px solid var(--cn-line) !important;
+    box-shadow: none !important;
+}
+.game_area_purchase_game { padding: 18px 20px !important; }
+#gameHeaderImageCtn img, .game_header_image_full, .highlight_ctn, #highlight_player_area, .highlight_strip { border-radius: 14px !important; overflow: hidden; }
+.highlight_strip_item { border-radius: 8px !important; overflow: hidden; }
+.apphub_AppName { font-size: 34px !important; font-weight: 900 !important; letter-spacing: -.3px; }
+.app_tag { border-radius: 999px !important; background: rgba(255, 255, 255, .08) !important; color: #cfd3d8 !important; border: none !important; padding: 3px 10px !important; }
+.app_tag:hover { background: var(--cn-accent) !important; color: #fff !important; }
+
+/* ---------- buttons: pills ---------- */
+.btn_green_steamui, .btn_green_white_innerfade, .btn_blue_steamui, .btnv6_blue_hoverfade, .btn_medium, .btnv6_green_white_innerfade,
+.btn_addtocart .btn_green_steamui, .queue_btn_follow .btnv6_blue_hoverfade, .DialogButton {
+    border-radius: 999px !important;
+    transition: transform .15s ease, filter .15s ease !important;
+}
+.btn_green_steamui:hover, .btn_green_white_innerfade:hover, .btnv6_blue_hoverfade:hover { transform: translateY(-1px); filter: brightness(1.12); }
+.btn_green_steamui > span, .btn_green_white_innerfade > span, .btnv6_blue_hoverfade > span, .btn_medium > span { border-radius: 999px !important; }
+
+/* ---------- community ---------- */
+.profile_header_bg, .profile_header_bg_texture { background: var(--cn-bg) !important; }
+.profile_leftcol .showcase_content_bg, .profile_customization, .profile_rightcol .responsive_count_link_area, .apphub_Card, .forum_topic {
+    background: var(--cn-panel) !important;
+    border-radius: 14px !important;
+    border: 1px solid var(--cn-line) !important;
+}
+.apphub_Card { transition: transform .2s ease, box-shadow .2s ease; }
+.apphub_Card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0, 0, 0, .6); }
+
+/* ---------- footer & scrollbars ---------- */
+#footer, #footer_spacer, .footer_content { background: var(--cn-bg) !important; border-top: 1px solid var(--cn-line); }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, .14); border-radius: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ---------- wide screens: the store fills the window like an app, not a thin column ---------- */
+@media (min-width: 1700px) { .responsive_page_template_content { zoom: 1.35; } }
+@media (min-width: 2300px) { .responsive_page_template_content { zoom: 1.5; } }
+
+/* ---------- search and text boxes ---------- */
+input[type="text"], input[type="search"], textarea {
+    background: #14151a !important; color: #e8eaed !important;
+    border: 1px solid rgba(255, 255, 255, .1) !important; border-radius: 999px !important;
+}
+textarea { border-radius: 12px !important; }
+
+/* decorative navy patterns Steam draws behind sections (marked by store.js) */
+.cn-nobg::before, .cn-nobg::after { display: none !important; }
