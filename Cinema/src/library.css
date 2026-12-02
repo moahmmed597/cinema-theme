@@ -69,6 +69,8 @@ body, #root, .SteamUIPopupHTML { background-color: rgb(var(--st-background)) !im
 /* account / bell / gear panel at the bottom-left: only with the list open */
 [class*="TitleBarControls"] { transition: opacity .25s ease; }
 body:not(:has(._9sPoVBFyE_vE87mnZJ5aB:hover)) [class*="TitleBarControls"]:not(:hover) { opacity: 0 !important; visibility: hidden !important; }
+body:not(:has(._9sPoVBFyE_vE87mnZJ5aB:hover)) ._1_yS5UP7el0aN4vntx3dx:not(:hover) { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
+._1_yS5UP7el0aN4vntx3dx { transition: opacity .2s ease; }
 
 /* ---------- downloads page ---------- */
 [class*="DownloadsPage"], [class*="downloads_"] { background: rgb(var(--st-background)) !important; }
